@@ -1,0 +1,153 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #333;
+        }
+
+        .kontejner {
+            width: 90%;
+            max-width: 1100px;
+            margin: 20px auto;
+
+            background-color: white;
+        }
+
+        .zaglavlje img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+        }
+
+        nav a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 16px 25px;
+        }
+
+        nav a:hover {
+            background-color: #555;
+        }
+
+        h1,
+        h3 {
+            color: #234f70;
+        }
+
+        .sadrzaj {
+            display: flex;
+            padding: 25px;
+            gap: 20px;
+        }
+
+        #glavni-deo {
+            width: 60%;
+            padding: 20px;
+            background-color: #e8f1f8;
+        }
+
+        #sporedni-deo {
+            width: 40%;
+            padding: 20px;
+            background-color: #f8eadf;
+        }
+
+        .animacija div {
+            text-align: center;
+
+        }
+
+        .animacija div img {
+
+            width: 100px;
+            height: 100px;
+            animation: animacija 4s linear infinite;
+        }
+
+        @keyframes animacija {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .kontakt-sadrzaj {
+            padding: 20px;
+            background-color: #e8f1f8;
+        }
+
+        .kontakt-okvir {
+            background-color: white;
+            padding: 20px;
+            width: 60%;
+            margin: 0 auto;
+        }
+
+        .kontakt-okvir label {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .kontakt-okvir input,
+        .kontakt-okvir textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            box-sizing: border-box;
+        }
+
+        .kontakt-okvir button {
+            padding: 10px 20px;
+            background-color: #387a35;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .onama-sadrzaj {
+            padding: 20px;
+            background-color: #e8f1f8;
+        }
+
+        .onama-tekst {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .onama-slika {
+            background-color: white;
+            padding: 20px;
+        }
+
+        .onama-slika img {
+            width: 30%;
+            max-height: 300px;
+            object-fit: cover;
+        }
+
+        @media (max-width: 700px) {
+            .sadrzaj {
+                flex-direction: column;
+            }
+
+            .glavni-stupac,
+            .sporedni-stupac {
+                width: 100%;
+            }
+
+            .kontakt-okvir {
+                width: 100%;
+                box-sizing: border-box;
+            }
+        }
